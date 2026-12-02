@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FundiLink</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #f5f5f5; }
+    .header {
+      background: #f97316;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .header h1 { font-size: 28px; }
+    .header p { font-size: 14px; margin-top: 8px; }
+    .container { padding: 20px; }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .card h2 { color: #f97316; margin-bottom: 12px; font-size: 18px; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      background: #f97316;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      margin-top: 12px;
+      cursor: pointer;
+    }
+    .fundi-item {
+      display: flex;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .fundi-item:last-child { border-bottom: none; }
+    .avatar {
+      width: 50px;
+      height: 50px;
+      background: #f97316;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      margin-right: 12px;
+    }
+    .fundi-info h3 { font-size: 16px; }
+    .fundi-info p { font-size: 13px; color: #666; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🔧 FundiLink</h1>
+    <p>Pata fundi sahihi kwa haraka</p>
+  </div>
+
+  <div class="container">
+    <div class="card">
+      <h2>Karibu!</h2>
+      <p>Chagua huduma unayohitaji:</p>
+      <button class="btn" onclick="alert('Umefungua huduma ya Umeme')">⚡ Umeme</button>
+      <button class="btn" onclick="alert('Umefungua huduma ya Plumbing')">🚿 Plumbing</button>
+      <button class="btn" onclick="alert('Umefungua huduma ya Useremala')">🔨 Useremala</button>
+    </div>
+
+    <div class="card">
+      <h2>Mafundi Wetu</h2>
+      <div class="fundi-item">
+        <div class="avatar">JM</div>
+        <div class="fundi-info">
+          <h3>Juma Mwangi</h3>
+          <p>⚡ Umeme • ⭐ 4.8 • Kazi 25</p>
+        </div>
+      </div>
+      <div class="fundi-item">
+        <div class="avatar">AH</div>
+        <div class="fundi-info">
+          <h3>Ali Hassan</h3>
+          <p>🚿 Plumbing • ⭐ 4.5 • Kazi 18</p>
+        </div>
+      </div>
+      <div class="fundi-item">
+        <div class="avatar">SK</div>
+        <div class="fundi-info">
+          <h3>Said Kombo</h3>
+          <p>🔨 Useremala • ⭐ 4.9 • Kazi 40</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Agiza Huduma</h2>
+      <p style="margin-bottom: 12px;">Unalipa kabla ya huduma. Pesa inashikiliwa na FundiLink.</p>
+      <button class="btn" onclick="alert('Fomu ya kuagiza itafunguka hapa')">📝 Agiza Sasa</button>
+    </div>
+  </div>
+</body>
+</html>
